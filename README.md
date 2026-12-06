@@ -1,16 +1,36 @@
-## Hi there 👋
+## Arda Şen
 
-<!--
-**senarda155/senarda155** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering undergraduate in Ankara. I work on network intrusion
+detection and explainable AI — systems that make a blocking decision and
+record the evidence behind it.
 
-Here are some ideas to get you started:
+Captain of my university's cybersecurity club: I run the member training
+program and lead our competition teams.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Publication
+
+**SENTINEL: A Hybrid Rule-Based and Explainable AI Architecture for Internal
+Network Intrusion Detection and Prevention**
+M. Milli, A. Şen · 19th International Conference on Information Security and
+Cryptology (ISCTürkiye 2026) · IEEE
+
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11779410) ·
+[Repository](https://github.com/senarda155/SENTINEL-ISCTurkiye-2026)
+
+Presented in person at BTK Ankara, October 2026.
+
+### Current work
+
+- A weight-space attack on neural-network intrusion detectors, and an
+  XAI-based method to detect it — paper in preparation
+- Detection and response tooling for the club's lab environment
+- CTF and wargame writeups, added as I work through them
+
+### Also
+
+- Cisco Ethical Hacker
+- EFES 2026 Savunma Bilim ve Teknolojileri Proje Yarışması — top 10
+
+### Contact
+
+[senarda155@gmail.com] 
