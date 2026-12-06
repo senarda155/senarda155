@@ -1,6 +1,6 @@
 ## Arda Şen
 
-Computer engineering undergraduate in Ankara. I work on network intrusion
+Computer engineering undergraduate in Istanbul. I work on network intrusion
 detection and explainable AI — systems that make a blocking decision and
 record the evidence behind it.
 
