@@ -27,8 +27,8 @@ Presented in person at BTK Ankara, October 2026.
 ## Competitions
 
 - **EFES 2026 Savunma Bilim ve Teknolojileri Proje Yarışması** · 🥉 3rd Place
-- **TEKNOFEST 20XX — Çelikkubbe Hava Savunma Sistemleri Yarışması** · Finalist
-- **TEKNOFEST 20XX — İnsansız Deniz Aracı Yarışması** · Finalist
+- **TEKNOFEST 2026 — Çelikkubbe Hava Savunma Sistemleri Yarışması** · Finalist
+- **TEKNOFEST 2026 — İnsansız Deniz Aracı Yarışması** · Finalist
 
 ## Certifications
 
